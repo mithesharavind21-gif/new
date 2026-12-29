@@ -1,0 +1,21 @@
+SMOOTHSCALE WINDOWS EXE BUILD — GITHUB FIX
+
+This package contains the SmoothScale 0.10 source and a Windows GitHub Actions workflow.
+
+UPLOAD:
+1. Open your GitHub repository and select Code.
+2. Upload the CONTENTS of the SmoothScale folder to the repository root (not the outer folder).
+3. Make sure .github/workflows/main.yml is included.
+4. If GitHub asks whether to replace an existing .github/workflows/main.yml, choose replace/overwrite.
+5. Commit the changes to the main branch.
+
+BUILD:
+1. Open the Actions tab.
+2. Select "Build SmoothScale for Windows".
+3. Open the newest run and wait for the green check.
+4. At the bottom of the successful run, download the "SmoothScale-exe" artifact.
+5. Extract the downloaded artifact ZIP. It contains SmoothScale.exe.
+
+If the run fails:
+Open the failed run, click the failed build step, and share the full error log.
+The EXE is not included in this package; GitHub's Windows runner compiles it.
